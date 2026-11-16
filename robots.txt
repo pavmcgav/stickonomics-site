@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pavmcgav.github.io/stickonomics-site/sitemap.xml
