@@ -71,4 +71,13 @@ dl.faq dt{font-weight:700;margin-top:1rem}
 dl.faq dd{margin:.2rem 0 0}
 ul.related,ul.plain{padding-left:1.2rem}
 .hub-intro{font-size:1.1rem}
+.embed button.play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#000;cursor:pointer}
+.embed button.play img{width:100%;height:100%;object-fit:cover;display:block}
+.embed .ytplay{position:absolute;left:50%;top:50%;width:76px;height:54px;margin:-27px 0 0 -38px;border-radius:14px;background:#141414;
+border:3px solid var(--yellow)}
+.embed .ytplay:after{content:"";position:absolute;left:30px;top:13px;border-left:20px solid var(--yellow);border-top:11px solid transparent;
+border-bottom:11px solid transparent}
+.embed button.play:hover .ytplay{background:var(--accent)}
+.embed a.fallback{position:absolute;left:12px;bottom:12px;background:var(--paper);padding:2px 8px;border-radius:6px}
+.asof{font-weight:700;margin-right:.4rem}
 @media (max-width:420px){body{font-size:17px}h1{font-size:1.8rem}.hero h1{font-size:2rem}}
